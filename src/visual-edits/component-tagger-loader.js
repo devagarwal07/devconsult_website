@@ -281,6 +281,18 @@ const dreiElems = [
     "TorusKnot"
 ];
 const shouldTag = (name) => !threeFiberElems.includes(name) && !dreiElems.includes(name);
+const isInsideCanvas = (node) => {
+    let curr = node.parent;
+    while (curr) {
+        if (curr.type === 'JSXElement' &&
+            curr.openingElement.name.type === 'JSXIdentifier' &&
+            curr.openingElement.name.name === 'Canvas') {
+            return true;
+        }
+        curr = curr.parent;
+    }
+    return false;
+};
 // ➕ Collect aliases of the Next.js <Image> component so we can reliably tag it even if it was renamed.
 const isNextImageAlias = (aliases, name) => aliases.has(name);
 const extractLiteralValue = (node) => {
