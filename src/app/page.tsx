@@ -110,10 +110,10 @@ export default function HomePage() {
               { t: "Architecture", d: "Cloud-native infrastructure designed for extreme reliability.", h: "02" },
               { t: "Intelligence", d: "Deep AI integration and complex data processing pipelines.", h: "03" }
             ].map((s, i) => (
-              <div key={i} className="bg-background p-16 hover:bg-brand-accent group transition-all duration-700">
-                <span className="text-xs font-black text-brand-accent mb-12 block group-hover:text-black">{s.h}</span>
-                <h3 className="text-4xl font-black uppercase mb-8 group-hover:text-black">{s.t}</h3>
-                <p className="text-muted-foreground group-hover:text-black/70 transition-colors text-lg leading-relaxed">{s.d}</p>
+              <div key={i} className="bg-background p-10 md:p-12 hover:bg-brand-accent group transition-all duration-500">
+                <span className="text-sm font-black text-brand-accent mb-8 block group-hover:text-black tracking-widest">{s.h}</span>
+                <h3 className="text-3xl font-black uppercase mb-6 group-hover:text-black leading-tight">{s.t}</h3>
+                <p className="text-muted-foreground group-hover:text-black/80 transition-colors text-base md:text-lg leading-relaxed">{s.d}</p>
               </div>
             ))}
           </div>
