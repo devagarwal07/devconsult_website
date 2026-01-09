@@ -55,12 +55,12 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-border/50 text-[10px] uppercase font-black tracking-[0.3em] text-muted-foreground">
-          <p>© 2024 SYNTAX CONSULTANCY. THE FUTURE IS CODE.</p>
-          <div className="mt-4 md:mt-0 opacity-50">
-            EST. 2024 // GLOBAL DEPLOYMENT
+          <div className="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-border/50 text-[10px] uppercase font-black tracking-[0.3em] text-muted-foreground">
+            <p>© 2024 DIALOGIC TECH SOLUTIONS. THE FUTURE IS CODE.</p>
+            <div className="mt-4 md:mt-0 opacity-50">
+              EST. 2024 // GLOBAL DEPLOYMENT
+            </div>
           </div>
-        </div>
       </div>
       
       {/* Decorative background element */}
