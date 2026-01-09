@@ -268,7 +268,15 @@ const dreiElems = [
     "SpotLight",
     "Stage",
     "Stars",
-    "OrbitControls"
+    "OrbitControls",
+    "Sphere",
+    "Box",
+    "Plane",
+    "Circle",
+    "Cone",
+    "Cylinder",
+    "Torus",
+    "TorusKnot"
 ];
 const shouldTag = (name) => !threeFiberElems.includes(name) && !dreiElems.includes(name);
 // ➕ Collect aliases of the Next.js <Image> component so we can reliably tag it even if it was renamed.
