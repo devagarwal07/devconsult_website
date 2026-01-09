@@ -1,3 +1,4 @@
+// @orchids-ignore
 "use client";
 
 import React, { useRef, useMemo } from "react";
