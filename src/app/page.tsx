@@ -21,9 +21,6 @@ export default function HomePage() {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: false }}
-            style={{
-              opacity: 1,
-            }}
             className="hero-content"
           >
             <div className="inline-flex items-center gap-2 px-4 py-1 border border-brand-accent text-brand-accent text-[10px] font-black uppercase tracking-[0.3em] mb-12">
@@ -31,7 +28,7 @@ export default function HomePage() {
               Availability: Q3/Q4 2024
             </div>
             
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-black font-heading leading-[0.9] mb-12 uppercase tracking-tighter hero-title">
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black font-heading leading-[0.9] mb-12 uppercase tracking-tighter hero-title">
               <TextReveal stagger={0.03}>We Build</TextReveal>
               <div className="text-stroke">
                 <TextReveal stagger={0.03} delay={0.2}>The Future</TextReveal>
