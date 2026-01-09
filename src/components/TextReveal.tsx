@@ -40,11 +40,12 @@ export default function TextReveal({
     });
 
     const tl = gsap.timeline({
-      scrollTrigger: {
-        trigger: textRef.current,
-        start: "top 85%",
-        toggleActions: "play none none reverse",
-      },
+        scrollTrigger: {
+          trigger: textRef.current,
+          start: "top 85%",
+          end: "bottom 15%",
+          toggleActions: "play reverse play reverse",
+        },
     });
 
     tl.to(targets, {
