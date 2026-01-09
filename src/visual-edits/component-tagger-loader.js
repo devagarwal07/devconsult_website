@@ -146,7 +146,8 @@ const threeFiberElems = [
     "fog",
     "fogExp2",
     "shape",
-    "colorShiftMaterial"
+    "colorShiftMaterial",
+    "Canvas"
 ];
 const dreiElems = [
     "AsciiRenderer",
