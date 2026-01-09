@@ -25,12 +25,12 @@ export default function Navbar() {
   return (
     <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? "bg-background/80 backdrop-blur-md border-b border-border/40 py-4" : "bg-transparent py-6"}`}>
       <div className="container mx-auto px-6 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 group">
-          <div className="w-8 h-8 bg-foreground flex items-center justify-center transition-transform group-hover:rotate-90">
-            <span className="text-background font-bold text-xl font-heading">S</span>
-          </div>
-          <span className="text-xl font-heading font-extrabold tracking-tighter uppercase">SYNTAX.</span>
-        </Link>
+          <Link href="/" className="flex items-center gap-2 group">
+            <div className="w-8 h-8 bg-foreground flex items-center justify-center transition-transform group-hover:rotate-90">
+              <span className="text-background font-bold text-xl font-heading">D</span>
+            </div>
+            <span className="text-xl font-heading font-extrabold tracking-tighter uppercase">DIALOGIC.</span>
+          </Link>
 
         <div className="hidden md:flex items-center gap-10">
           {NAV_LINKS.map((link) => (
