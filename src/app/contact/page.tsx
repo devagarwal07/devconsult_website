@@ -64,24 +64,24 @@ export default function ContactPage() {
               <div>
                 <h3 className="text-sm font-black uppercase tracking-[0.4em] text-brand-accent mb-8">Direct Contact</h3>
                 <div className="space-y-6">
-                  <a href="mailto:hello@syntax.com" className="group flex items-center gap-6 p-6 border border-border hover:border-brand-accent transition-colors">
-                    <div className="w-12 h-12 bg-brand-muted flex items-center justify-center group-hover:bg-brand-accent group-hover:text-black transition-colors">
-                      <Mail size={20} />
+                    <a href="mailto:hello@dialogic.tech" className="group flex items-center gap-6 p-6 border border-border hover:border-brand-accent transition-colors">
+                      <div className="w-12 h-12 bg-brand-muted flex items-center justify-center group-hover:bg-brand-accent group-hover:text-black transition-colors">
+                        <Mail size={20} />
+                      </div>
+                      <div>
+                        <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Email</p>
+                        <p className="text-lg font-bold">hello@dialogic.tech</p>
+                      </div>
+                    </a>
+                    <div className="group flex items-center gap-6 p-6 border border-border hover:border-brand-accent transition-colors">
+                      <div className="w-12 h-12 bg-brand-muted flex items-center justify-center group-hover:bg-brand-accent group-hover:text-black transition-colors">
+                        <Phone size={20} />
+                      </div>
+                      <div>
+                        <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Phone</p>
+                        <p className="text-lg font-bold">+1 (888) DIALOG-0</p>
+                      </div>
                     </div>
-                    <div>
-                      <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Email</p>
-                      <p className="text-lg font-bold">hello@syntax.dev</p>
-                    </div>
-                  </a>
-                  <div className="group flex items-center gap-6 p-6 border border-border hover:border-brand-accent transition-colors">
-                    <div className="w-12 h-12 bg-brand-muted flex items-center justify-center group-hover:bg-brand-accent group-hover:text-black transition-colors">
-                      <Phone size={20} />
-                    </div>
-                    <div>
-                      <p className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mb-1">Phone</p>
-                      <p className="text-lg font-bold">+1 (888) SYNTAX-0</p>
-                    </div>
-                  </div>
                 </div>
               </div>
 
