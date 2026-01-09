@@ -27,10 +27,12 @@ export default function HomePage() {
               Availability: Q3/Q4 2024
             </div>
             
-            <h1 className="text-7xl md:text-[12rem] font-black font-heading leading-[0.8] mb-12 uppercase tracking-tighter">
-              We Build <br />
-              <span className="text-stroke">The Future</span> <br />
-              Of Code.
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-black font-heading leading-[0.9] mb-12 uppercase tracking-tighter">
+              <TextReveal stagger={0.03}>We Build</TextReveal>
+              <div className="text-stroke">
+                <TextReveal stagger={0.03} delay={0.2}>The Future</TextReveal>
+              </div>
+              <TextReveal stagger={0.03} delay={0.4}>Of Code.</TextReveal>
             </h1>
           </motion.div>
 
