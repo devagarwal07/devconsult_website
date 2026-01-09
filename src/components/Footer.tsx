@@ -9,13 +9,13 @@ export default function Footer() {
     <footer className="py-24 border-t border-border bg-background relative overflow-hidden">
       <div className="container mx-auto px-6 relative z-10">
         <div className="grid md:grid-cols-4 gap-12 mb-20">
-          <div className="col-span-2">
-            <Link href="/" className="flex items-center gap-2 mb-8">
-              <div className="w-8 h-8 bg-foreground flex items-center justify-center">
-                <span className="text-background font-bold text-xl font-heading">S</span>
-              </div>
-              <span className="text-xl font-heading font-extrabold tracking-tighter uppercase">SYNTAX.</span>
-            </Link>
+            <div className="col-span-2">
+              <Link href="/" className="flex items-center gap-2 mb-8">
+                <div className="w-8 h-8 bg-foreground flex items-center justify-center">
+                  <span className="text-background font-bold text-xl font-heading">D</span>
+                </div>
+                <span className="text-xl font-heading font-extrabold tracking-tighter uppercase">DIALOGIC.</span>
+              </Link>
             <p className="text-xl text-muted-foreground max-w-sm mb-8">
               Architecting high-performance digital infrastructure for the next generation of global industry leaders.
             </p>
