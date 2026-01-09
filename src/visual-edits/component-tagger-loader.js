@@ -385,7 +385,7 @@ const getSemanticName = (node, mapContext, imageAliases) => {
 function componentTagger(src, map) {
     const done = this.async();
     try {
-        if (/node_modules/.test(this.resourcePath))
+        if (/node_modules/.test(this.resourcePath) || src.includes('// @orchids-ignore'))
             return done(null, src, map);
         const ast = (0, parser_1.parse)(src, {
             sourceType: 'module',
