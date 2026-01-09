@@ -436,6 +436,8 @@ function componentTagger(src, map) {
                 var _a;
                 if (node.type !== 'JSXOpeningElement')
                     return;
+                if (isInsideCanvas(node))
+                    return;
                 const mapContext = findMapContext(node, variables);
                 const semanticName = getSemanticName(node, mapContext, imageAliases);
                 if (!semanticName ||
