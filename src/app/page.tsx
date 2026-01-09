@@ -139,12 +139,12 @@ export default function HomePage() {
                 </Link>
               </div>
               <div className="flex flex-col justify-end">
-                <div className="p-12 border border-white/10 bg-white/5 backdrop-blur-sm">
-                  <blockquote className="text-xl italic mb-8">
-                    &quot;Syntax operates at a level of technical depth that is rare in the industry. They are our go-to partner for mission-critical systems.&quot;
-                  </blockquote>
-                  <p className="font-black uppercase tracking-widest text-brand-accent">Marcus Vane // CTO @ NeuraPath</p>
-                </div>
+                  <div className="p-12 border border-white/10 bg-white/5 backdrop-blur-sm">
+                    <blockquote className="text-xl italic mb-8">
+                      &quot;Dialogic operates at a level of technical depth that is rare in the industry. They are our go-to partner for mission-critical systems.&quot;
+                    </blockquote>
+                    <p className="font-black uppercase tracking-widest text-brand-accent">Marcus Vane // CTO @ NeuraPath</p>
+                  </div>
               </div>
             </div>
           </div>
