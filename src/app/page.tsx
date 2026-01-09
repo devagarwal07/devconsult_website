@@ -7,6 +7,7 @@ import { ArrowUpRight, ChevronRight, CheckCircle2 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import TextReveal from "@/components/TextReveal";
+import Scene3D from "@/components/Scene3D";
 import { Button } from "@/components/ui/button";
 
 export default function HomePage() {
@@ -16,6 +17,7 @@ export default function HomePage() {
 
       {/* Hero Section */}
       <section id="hero" className="relative pt-48 pb-32 overflow-hidden border-b border-border">
+        <Scene3D />
         <div className="container mx-auto px-6 relative z-10">
           <motion.div
             initial={{ opacity: 0 }}
@@ -65,7 +67,7 @@ export default function HomePage() {
         </div>
 
         {/* Decorative Grid */}
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:80px_80px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]" />
+        <div className="absolute inset-0 -z-20 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:80px_80px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]" />
       </section>
 
       {/* Marquee */}
@@ -100,7 +102,7 @@ export default function HomePage() {
               </p>
             </div>
             <Link href="/services" className="group flex items-center gap-4 text-sm font-black uppercase tracking-[0.2em] hover:text-brand-accent transition-colors">
-              Explores Services <ChevronRight className="group-hover:translate-x-2 transition-transform" />
+              Explore Services <ChevronRight className="group-hover:translate-x-2 transition-transform" />
             </Link>
           </div>
 
@@ -110,11 +112,17 @@ export default function HomePage() {
               { t: "Architecture", d: "Cloud-native infrastructure designed for extreme reliability.", h: "02" },
               { t: "Intelligence", d: "Deep AI integration and complex data processing pipelines.", h: "03" }
             ].map((s, i) => (
-              <div key={i} className="bg-background p-10 md:p-12 hover:bg-brand-accent group transition-all duration-500">
-                <span className="text-sm font-black text-brand-accent mb-8 block group-hover:text-black tracking-widest">{s.h}</span>
-                <h3 className="text-3xl font-black uppercase mb-6 group-hover:text-black leading-tight">{s.t}</h3>
-                <p className="text-muted-foreground group-hover:text-black/80 transition-colors text-base md:text-lg leading-relaxed">{s.d}</p>
-              </div>
+              <motion.div 
+                key={i} 
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-background p-12 md:p-16 hover:bg-brand-accent group transition-all duration-500 cursor-default"
+              >
+                <span className="text-xs font-black text-brand-accent mb-10 block group-hover:text-black tracking-widest">{s.h}</span>
+                <h3 className="text-4xl font-black uppercase mb-8 group-hover:text-black leading-none">{s.t}</h3>
+                <p className="text-muted-foreground group-hover:text-black/80 transition-colors text-lg md:text-xl leading-snug">{s.d}</p>
+              </motion.div>
             ))}
           </div>
         </div>
