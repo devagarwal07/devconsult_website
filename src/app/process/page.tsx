@@ -114,7 +114,7 @@ export default function ProcessPage() {
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl md:text-6xl font-black uppercase mb-12 text-center">
-              The Syntax <span className="text-brand-accent">Method</span>
+              The Dialogic <span className="text-brand-accent">Method</span>
             </h2>
             <div className="grid md:grid-cols-2 gap-px bg-background/10">
               {[
