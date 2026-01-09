@@ -44,9 +44,9 @@ export default function HomePage() {
               transition={{ delay: 0.5, duration: 1 }}
               className="md:col-span-6"
             >
-              <p className="text-xl md:text-3xl text-muted-foreground leading-tight max-w-xl">
-                Syntax is an elite engineering consultancy specialized in architecting resilient digital infrastructure for industry leaders.
-              </p>
+                <p className="text-xl md:text-3xl text-muted-foreground leading-tight max-w-xl">
+                  Dialogic Tech Solutions is an elite engineering consultancy specialized in architecting resilient digital infrastructure for industry leaders.
+                </p>
             </motion.div>
             <div className="md:col-span-6 flex flex-wrap gap-6 md:justify-end">
               <Link href="/contact">
