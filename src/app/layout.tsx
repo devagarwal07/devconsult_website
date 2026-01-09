@@ -6,7 +6,7 @@ import Script from "next/script";
 import SmoothScroll from "@/components/SmoothScroll";
 
 export const metadata: Metadata = {
-  title: "Syntax | Development Consultancy",
+  title: "Dialogic Tech Solutions | Development Consultancy",
   description: "High-end engineering for ambitious startups.",
 };
 
